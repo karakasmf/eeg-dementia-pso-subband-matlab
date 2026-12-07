@@ -1,0 +1,20 @@
+# Data and results (never committed)
+*.mat
+*.xlsx
+*.csv
+*.set
+*.fdt
+*.edf
+results/
+
+# Third-party functions (download them separately, see README)
+jfeeg.m
+jfemg.m
+cissa.m
+diagaver.m
+extend.m
+
+# MATLAB
+*.asv
+*.m~
+slprj/
